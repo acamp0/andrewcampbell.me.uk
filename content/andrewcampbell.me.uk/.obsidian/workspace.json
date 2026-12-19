@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Strategy/Understanding the Data Landscape.md",
+                "file": "Log/2026-12-19 Hardware and sidequests.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Understanding the Data Landscape"
+              "title": "2026-12-19 Hardware and sidequests"
             }
           }
         ]
@@ -190,14 +190,18 @@
   },
   "active": "51d0352c1e0a82be",
   "lastOpenFiles": [
-    "Vault/Digital Gardening/growth stage.md",
-    "Strategy/Understanding the Data Landscape.md",
-    "Strategy",
+    "Vault/Working with local LLMs/vscode continue plugin.md",
+    "Log/2026-12-19 Hardware and sidequests.md",
+    "Log/2026-12-01 Local LLMs running out of context tokens.md",
     "Vault/Working with local LLMs/output and internal token limits.md",
+    "Log/log-assets/2026-12-19",
+    "Log/log-assets",
+    "Strategy/Understanding the Data Landscape.md",
+    "Vault/Digital Gardening/growth stage.md",
+    "Strategy",
     "Vault/_template.md",
     "Vault/Working with local LLMs/create a persistent custom model.md",
     "Vault/Digital Gardening",
-    "Log/2026-12-01 Local LLMs running out of context tokens.md",
     "Vault/Working with local LLMs",
     "Vault",
     "Log"
