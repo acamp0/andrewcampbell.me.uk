@@ -13,7 +13,7 @@ I'll give an example. A Lead to Cash funnel might pass through several systems, 
 - **Billing:** This could be a one-off, a subscription, or some combination of the two. Discounts are calculated; money changes hands; invoices are generated and distributed.
 
 ```
-sequenceDiagram
+mermaid sequenceDiagram
     autonumber
     participant Sales as Sales Team (CRM)
     participant Orders as Order System
