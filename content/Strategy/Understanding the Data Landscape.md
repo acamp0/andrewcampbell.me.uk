@@ -12,7 +12,10 @@ read_previous_link:
 read_next_link:
 last_updated: 2026-12-20
 ---
->***Product Note:** This page establishes the 'Context' pillar of our strategy. Before we map movement (Wardley), we must first define the territory. This section validates the 'Product Management' focus on understanding User Needs by identifying the silos that exist before data integration begins.*
+>***Product Note:** This page establishes the 'Context' pillar of our strategy. Before we map movement (Wardley), we must first define the territory. This section validates the 'Product Management' focus on understanding User Needs by identifying the silos that exist before data integration begins.
+> To accurately navigate the complexity of the data landscape, I have adopted a Dual-Track Strategy.
+> - **Data Product:** Focuses on Functional Requirements. This track tracks the movement of entities (e.g., Leads, Orders) through the business funnel. Use this to understand what value we are delivering to the stakeholders.
+> - **Data Platform:** Focuses on Non-Functional Requirements. This track covers the "plumbing"—the reliability, scalability, and tooling of our pipelines. Use this to understand how we ensure the system remains robust and performant.*
 
 The first step in deciding *what* to build and *when* is understanding the landscape in which you are operating. And the only way to understand the landscape is to talk to people. Typically, most people will understand their own corner of the organisation (their own 'vertical') in great depth, but will have only a surface-level understanding of what's going on the next department over.
 ## The data team as a process hub
@@ -120,7 +123,18 @@ Anchors and needs in place, we list out the components that represent our techni
 
 ## Drawing it out - the Wardley Map
 
-First we list out the components that are needed to serve the business need. Note that in Wardley mapping we are assessing the maturity of a component by whether it's a solved problem in the market, not whether it's a solved problem in your organisation. You might be building your own source control platform, but Wardley asks you to consider whether that's really your differentiator, and whether that's where you want to invest your time and money given you can buy a cloud hosted service and reassign those engineers to genuinely revenue-moving tasks.
+First we list out the components that are needed to serve the business need. 
+
+For example: you might be building your own source control platform, but Wardley asks you to consider whether that's really your differentiator? Is that where you want to invest your time and money given you can buy a cloud hosted service and reassign those engineers to genuinely revenue-moving tasks?
+
+I'm going to draw two maps, and we'll follow them down separate threads in subsequent pages.
+
+1. **Data architecture:** What data do we ingest? What currently exists as a product? Where do we need to evolve our data product offering to deliver on these users needs?
+2. **Data tool architecture:** How do we need to evolve our platform and tool offering to deliver on these users needs?
+
+### The Data Tools
+
+Each of these components represents a capability that can be mapped to a specific tool (or possibly tools) that exist in the organisation. Note that in Wardley mapping we are assessing the maturity of a component by whether it's a solved problem in the **market**, not whether it's a solved problem in **your organisation**. 
 
 | Component | Wardley Stage (Market) | Strategic Signal | 
 | :--- | :--- | :--- | 
@@ -145,6 +159,8 @@ First we list out the components that are needed to serve the business need. Not
 | AgenticAnalytics | Genesis | Unique Innovation |
 
 The we place them on a map scoring each by visibility to the anchor (end user) and **market** maturity. By convention the anchors - users and needs - are spread out to make the map easier to read, we don't try to rank them by maturity.
+
+> ***Product Note:** Platform Map iteration 1: Focus on identifying visibility gaps and understanding crunch points in our existing stack.*
 
 ```mermaid
 wardley-beta
