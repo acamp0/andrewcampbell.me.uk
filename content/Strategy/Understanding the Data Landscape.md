@@ -12,8 +12,8 @@ I'll give an example. A Lead to Cash funnel might pass through several systems, 
 - **Provisioning:** The thing that was ordered is provided to the customer; supply chains and activities are choreographed; status updates are fed to relevant systems and stakeholders
 - **Billing:** This could be a one-off, a subscription, or some combination of the two. Discounts are calculated; money changes hands; invoices are generated and distributed.
 
-```
-mermaid sequenceDiagram
+```mermaid
+sequenceDiagram
     autonumber
     participant Sales as Sales Team (CRM)
     participant Orders as Order System
@@ -131,7 +131,7 @@ First we list out the components that are needed to serve the business need. Not
 
 The we place them on a map scoring each by visibility to the anchor (end user) and **market** maturity. By convention the anchors - users and needs - are situated for visibility on the map, not by maturity.
 
-```
+```mermaid
 wardley-beta
 title Data Landscape: Lead-to-Cash Visibility
 size [1100, 800]
