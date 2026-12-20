@@ -51,19 +51,21 @@ But your data team consumes information from each of these systems and, in order
 ### Anchors
 
 I'm a big fan of [Simon Wardley's writing](https://www.swardleymaps.com/writings-books) about using maps to understand the business landscape, and in Simon's process we start by understanding our anchors.
-#### Anchor: Sales team
+
+The anchors are the context for the Wardley map. In this case we'll be using personas, and we'll be drastically simplifying to just the core, primary needs of our personas for their lead to cash funnel.
+#### 1. Anchor: Sales team
 - **The Need:** I need to know if the customer's order is being fulfilled so I can manage their expectations. (N1)
 - **The Pain Point:** They can see the CRM (Lead), but they are "blind" once the order moves to Provisioning. They need information from other departments to get answers.
 - **Pain Reliever:** The data product should provide visibility across the hand-off.
-####  Anchor: Operations/Provisioning Team
+####  2. Anchor: Operations/Provisioning Team
 - **The Need:** I need to know if I'm meeting my SLAs for getting products provisioned and online. (N2)
 - **The Pain Point:** Order validation can mean orders are rejected at point of entry. Information gets "lost in translation" or degraded as it moves from the CRM to the Order system.
 - **Pain Reliever:** The data product ensures data integrity across the flow.
-#### Anchor: Finance/Billing Team
+#### 3. Anchor: Finance/Billing Team
 - **The Need:** I need to reconcile that *what is currently provisioned* is the same as *what is currently billed* to ensure activations, terminations or upgrades/downgrades haven't been lost in the provisioning/billing integration. (N3)
 - **The Pain Point:** They have to manually reconcile three different systems to ensure the discount was applied correctly.
 - **Pain Reliever:** The data product provides actionable insights for automated reconciliation.
-#### Anchor: Executive/Leadership Team
+#### 4. Anchor: Executive/Leadership Team
 - **The Need:** I need to know where the bottlenecks are in our entire lifecycle. (N4)
 - **The Need:** I need to know what products are generating a profit, the active base, and what their trajectory is across both of those measures over time. (N5)
 - **The Pain Point:** They see the "Lead" and they see the "Revenue," but they can't see the "Dead Zone" in the middle where orders get stuck, and they don't see how revenue stacks up against cost of provision.
@@ -72,7 +74,6 @@ I'm a big fan of [Simon Wardley's writing](https://www.swardleymaps.com/writings
 ### Components
 
 Anchors and needs in place, we list out the components that represent our technical capability.
-
 ####  The Experience Layer (User Needs & Actionable Insights)
 
 - **BI Visualisation:** The front-door for human users.
