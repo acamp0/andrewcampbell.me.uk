@@ -1,3 +1,17 @@
+---
+title: Understanding the Data Landscape
+publish: true
+type: strategy
+tags:
+  - strategy
+  - wardley-map
+  - data-governance
+  - architecture
+description: "Exploring the 'Context' pillar: mapping the Lead-to-Cash funnel and identifying the strategic priorities in organizational data flow."
+read_previous_link:
+read_next_link:
+last_updated: 2026-12-20
+---
 >***Product Note:** This page establishes the 'Context' pillar of our strategy. Before we map movement (Wardley), we must first define the territory. This section validates the 'Product Management' focus on understanding User Needs by identifying the silos that exist before data integration begins.*
 
 The first step in deciding *what* to build and *when* is understanding the landscape in which you are operating. And the only way to understand the landscape is to talk to people. Typically, most people will understand their own corner of the organisation (their own 'vertical') in great depth, but will have only a surface-level understanding of what's going on the next department over.
@@ -130,7 +144,7 @@ First we list out the components that are needed to serve the business need. Not
 | MCPServer | Transition | Internal Logic / Build | 
 | AgenticAnalytics | Genesis | Unique Innovation |
 
-The we place them on a map scoring each by visibility to the anchor (end user) and **market** maturity. By convention the anchors - users and needs - are situated for visibility on the map, not by maturity.
+The we place them on a map scoring each by visibility to the anchor (end user) and **market** maturity. By convention the anchors - users and needs - are spread out to make the map easier to read, we don't try to rank them by maturity.
 
 ```mermaid
 wardley-beta
@@ -143,34 +157,34 @@ anchor Ops [0.95, 0.40]
 anchor Finance [0.95, 0.60]
 anchor Executive [0.95, 0.80]
 
-Sales -> "Is order being fulfilled?"
-Ops -> "Are we proivisioning to SLAs?"
-Finance -> "Need to reconcile provisioned vs billed"
-Executive -> "Need to understand bottlenecks"
-Executive -> "Need product KPIs"
+Sales -> "Order fulfilled?"
+Ops -> "Proivisioning SLAs?"
+Finance -> "Reconcile to billing"
+Executive -> "Understand bottlenecks"
+Executive -> "Product KPIs"
 
 %% User needs
-anchor "Is order being fulfilled?" [0.9,0.2]
-anchor "Are we proivisioning to SLAs?" [0.9,0.4]
-anchor "Need to reconcile provisioned vs billed" [0.88, 0.6]
-anchor "Need to understand bottlenecks" [0.9,0.75]
-anchor "Need product KPIs" [0.88,0.85]
+anchor "Order fulfilled?" [0.87,0.2]
+anchor "Proivisioning SLAs?" [0.9,0.4]
+anchor "Reconcile to billing" [0.87, 0.6]
+anchor "Understand bottlenecks" [0.9,0.75]
+anchor "Product KPIs" [0.87,0.85]
 
-"Is order being fulfilled?" -> BIVisualisation
-"Is order being fulfilled?" -> AgenticAnalytics
-"Is order being fulfilled?" -> API
-"Are we proivisioning to SLAs?" -> BIVisualisation
-"Are we proivisioning to SLAs?" -> API
-"Need to reconcile provisioned vs billed" -> BIVisualisation
-"Need to understand bottlenecks" -> AgenticAnalytics
-"Need product KPIs" -> BIVisualisation
-"Need product KPIs" -> API
+"Order fulfilled?" -> BIVisualisation
+"Order fulfilled?" -> AgenticAnalytics
+"Order fulfilled?" -> API
+"Proivisioning SLAs?" -> BIVisualisation
+"Proivisioning SLAs?" -> API
+"Reconcile to billing" -> BIVisualisation
+"Understand bottlenecks" -> AgenticAnalytics
+"Product KPIs" -> BIVisualisation
+"Product KPIs" -> API
 
 %% Experience Layer
 component AgenticAnalytics [0.8, 0.28]
 component BIVisualisation [0.8, 0.65] (inertia)
 component API [0.79, 0.540]
-component ExcelSpreadsheets [0.752, 0.70] (inertia)
+component ExcelSpreadsheets [0.742, 0.70] (inertia)
 
 AgenticAnalytics -> MCPServer
 BIVisualisation -> SemanticLayer
@@ -180,13 +194,13 @@ API -> SemanticLayer
 API -> MetadataCatalogue
 
 %% Logic & Governance Layer
-component SemanticLayer [0.70, 0.45]
+component SemanticLayer [0.68, 0.45]
 component MCPServer [0.750, 0.350]
-component VectorIndex [0.66, 0.4]
+component VectorIndex [0.66, 0.405]
 component DataTransformation [0.63,0.55]
-component DataGovernance [0.55, 0.46]
-component Observability [0.52, 0.55]
-component MetadataCatalogue [0.62, 0.7]
+component DataGovernance [0.54, 0.46]
+component Observability [0.50, 0.55]
+component MetadataCatalogue [0.61, 0.7]
 
 MCPServer -> SemanticLayer
 MCPServer -> VectorIndex
@@ -199,8 +213,8 @@ Observability -> DataOrchestration
 Observability -> DataIngestion
 
 %% Movement & Storage Layer
-component DataOrchestration [0.48, 0.58]
-component DataIngestion [0.46, 0.66]
+component DataOrchestration [0.44, 0.58]
+component DataIngestion [0.41, 0.66]
 component DataStorage [0.2, 0.78]
 component SourceControl [0.25, 0.7]
 
@@ -228,13 +242,15 @@ BIEngine -> Compute
 Compute -> DataPlatform
 
 %% Strategic Notes
-note "Dashboards are unfashionable but still well used" [0.794, 0.68]
-note "They will not die" [0.745, 0.73]
-note "Finding the right data is today's analytics challenge" [0.61, 0.71]
-note "The semantic layer is critical path, we should try to productise" [0.69, 0.5]
-note "Everything relies on governance - this area needs focus" [0.56, 0.58]
+note "Dashboards: unfashionable but still well used" [0.794, 0.69]
+note "Spreadsheets: They will not die" [0.735, 0.74]
+note "Analyst Challenge: Finding the right data" [0.60, 0.72]
+note "Semantic layer: productise ASAP" [0.68, 0.05]
+note "Governance: Everything relies on this" [0.54, 0.50]
 ```
 
-This view is useful in itself, it quickly becomes apparent where your bottlenecks and critical paths are. See how the map funnels from top left to bottom right - this indicates that might be in broadly the right place, our most visible components are those that we put the most focus into cutomising. You can start to pick out some inertia around dashboards and excel data sources.
+This view is useful in itself, it quickly becomes apparent where your bottlenecks and critical paths are. See how the map funnels from top left to bottom right - this indicates that we might be in broadly the right place.
+
+Our heaviest customisation goes into components that are most visible to end users - they are our differentiators. You can start to pick out some inertia around dashboards and excel data sources. You can see that all paths pass through Governance, so this process deserves disproportionate attention.
 
 But the map is going to become a whole lot noisier in the next section where we start adding a view of our internal organisational position and our best estimates of how the market will move over the next period of time. This is where Wardley mapping really shines and where having a map allows you to start making more informed decisions.
