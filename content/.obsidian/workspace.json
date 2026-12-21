@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Strategy/Understanding the Data Landscape.md",
+                "file": "Strategy/1. Understanding the Data Landscape.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Understanding the Data Landscape"
+              "title": "1. Understanding the Data Landscape"
             }
           }
         ]
@@ -190,7 +190,9 @@
   },
   "active": "78bfaf7bfd67326c",
   "lastOpenFiles": [
-    "index.md",
-    "Strategy/Understanding the Data Landscape.md"
+    "Strategy/3. The Data Platform view.md",
+    "Strategy/2. The Data Product view.md",
+    "Strategy/1. Understanding the Data Landscape.md",
+    "index.md"
   ]
 }
